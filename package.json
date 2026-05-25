@@ -1,0 +1,23 @@
+{
+  "name": "speeddtest",
+  "version": "1.0.0",
+  "description": "Minimalist Monochromatic Network Speed Analyzer with Serverless Ad Network",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite --port 3000 --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "speedtest",
+    "monochrome",
+    "minimalist",
+    "serverless",
+    "network"
+  ],
+  "author": "Mohit Dudwal",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
